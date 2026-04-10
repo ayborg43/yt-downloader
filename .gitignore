@@ -1,0 +1,16 @@
+# Claude context file
+CLAUDE.md
+
+# Downloaded audio files
+downloads/
+
+# Local FFmpeg binary
+ffmpeg/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/

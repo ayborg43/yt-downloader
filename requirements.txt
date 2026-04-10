@@ -1,0 +1,3 @@
+yt-dlp
+mutagen
+# mutagen is needed for certain metadata operations in yt-dlp
